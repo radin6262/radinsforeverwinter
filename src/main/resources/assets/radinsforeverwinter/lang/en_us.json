@@ -1,0 +1,28 @@
+{
+  "itemGroup.radinsforeverwinter": "Example Mod Tab",
+  "block.radinsforeverwinter.example_block": "Example Block",
+  "item.radinsforeverwinter.example_item": "Example Item",
+
+  "commands.radinsforeverwinter.started": "Forever winter started.",
+  "commands.radinsforeverwinter.stopped": "Forever winter stopped.",
+
+  "radinsforeverwinter.configuration.title": "Radin's Forever Winter Configs",
+  "radinsforeverwinter.configuration.section.radinsforeverwinter.common.toml": "Radin's Forever Winter Configs",
+  "radinsforeverwinter.configuration.section.radinsforeverwinter.common.toml.title": "Radin's Forever Winter Configs",
+  "radinsforeverwinter.configuration.items": "Item List",
+  "radinsforeverwinter.configuration.logDirtBlock": "Log Dirt Block",
+  "radinsforeverwinter.configuration.magicNumberIntroduction": "Magic Number Text",
+  "radinsforeverwinter.configuration.magicNumber": "Magic Number",
+  "radinsforeverwinter.configuration.fogEnabled": "Snow Fog",
+  "radinsforeverwinter.configuration.fogEnabled.tooltip": "Show dense snow fog while the forever winter is on.",
+  "radinsforeverwinter.configuration.fogStartDistance": "Fog Start Distance",
+  "radinsforeverwinter.configuration.fogStartDistance.tooltip": "Distance in blocks where the snow fog starts.",
+  "radinsforeverwinter.configuration.fogEndDistance": "Fog End Distance",
+  "radinsforeverwinter.configuration.fogEndDistance.tooltip": "Distance in blocks where the snow fog is fully dense.",
+  "radinsforeverwinter.configuration.fogColorRed": "Fog Color Red",
+  "radinsforeverwinter.configuration.fogColorRed.tooltip": "Red value of the fog color (0 to 255).",
+  "radinsforeverwinter.configuration.fogColorGreen": "Fog Color Green",
+  "radinsforeverwinter.configuration.fogColorGreen.tooltip": "Green value of the fog color (0 to 255).",
+  "radinsforeverwinter.configuration.fogColorBlue": "Fog Color Blue",
+  "radinsforeverwinter.configuration.fogColorBlue.tooltip": "Blue value of the fog color (0 to 255)."
+}
